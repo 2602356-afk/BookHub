@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #111;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn {
+    display: inline-block;
+    background: #045d5d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #033f3f;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 5%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #045d5d;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    color: #111;
+    font-size: 14px;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+nav a.active {
+    color: #045d5d;
+    border-bottom: 2px solid #045d5d;
+}
+
+/* Hero */
+.hero {
+    /* put your picture in the same folder and name it hero.jpg */
+    background: linear-gradient(90deg, #fbf1e4 45%, transparent 70%),
+                url("hero.jpg") right center / cover,
+                #fbf1e4;
+    padding: 40px 5%;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    max-width: 400px;
+}
+
+.hero h1 span {
+    color: #045d5d;
+}
+
+.hero p {
+    max-width: 420px;
+    line-height: 1.6;
+    margin: 12px 0 20px;
+}
+
+/* Sections */
+.section {
+    padding: 15px 5%;
+}
+
+/* heading with a line on both sides */
+.section h2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+.section h2::before,
+.section h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+/* Categories */
+.category {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.category i {
+    font-size: 30px;
+}
+
+.green  { background: #e4f4ee; }
+.blue   { background: #e3f0fd; }
+.yellow { background: #fdf5e1; }
+.purple { background: #ede8fc; }
+
+.green i  { color: #045d5d; }
+.blue i   { color: #1b5fc1; }
+.yellow i { color: #d18f00; }
+.purple i { color: #5b3cc4; }
+
+/* Books */
+.book {
+    display: flex;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cover {
+    width: 80px;
+    height: 110px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    padding: 12px 5px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.forest   { background: linear-gradient(#173d16, #8a9a2b); color: white; }
+.code     { background: #0d2a3d; color: white; }
+.business { background: #f3ecdd; }
+.learning { background: #e8d3b0; }
+
+.book h3 {
+    font-size: 14px;
+}
+
+.book p {
+    font-size: 12px;
+    color: #555;
+    margin: 5px 0 10px;
+}
+
+.book h4 {
+    color: #045d5d;
+    margin-bottom: 10px;
+}
+
+.book .btn {
+    font-size: 12px;
+    padding: 8px 10px;
+}
+.hero {
+    position: relative;
+}
+
+.hero img {
+    position: absolute;
+    right: 0;
+    top: 20px;
+    bottom:20px;
+    width: 50%;
+    height:90%;
+    object-fit: cover;
+}
+/* Footer */
+footer {
+    background: #044b4d;
+    color: white;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 25px 5%;
+}
+
+footer .logo {
+    color: white;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+footer a {
+    display: block;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+    font-size: 22px;
+}
+
+.copyright {
+    background: #033b3d;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .grid,
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 20px;
+    }
+}
